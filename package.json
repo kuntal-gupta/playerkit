@@ -1,0 +1,37 @@
+{
+  "name": "com.puzzlecraftgames.playerkit",
+  "version": "1.0.0",
+  "displayName": "Player Kit",
+  "description": "Player sign-in, cloud save and leaderboards for mobile games on Unity Gaming Services.\n\nSigns the player in anonymously on start, saves keyed data on the device at once and syncs it with Cloud Save (offline-first, with a clear conflict rule and batched uploads), and submits and reads leaderboard scores, with a simple uGUI leaderboard list. Every call is safe offline, before sign-in or without the services packages: it returns a result instead of throwing.\n\nThe Unity Gaming Services packages are optional: install the ones you use from Tools > Player Kit > Setup Window.",
+  "unity": "2022.3",
+  "documentationUrl": "https://github.com/kuntal-gupta/playerkit/blob/main/Documentation~/SetupGuide.md",
+  "changelogUrl": "https://github.com/kuntal-gupta/playerkit/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kuntal-gupta/playerkit/blob/main/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kuntal-gupta/playerkit.git"
+  },
+  "author": {
+    "name": "PuzzleCraft Games",
+    "email": "support@puzzlecraftgames.com"
+  },
+  "keywords": [
+    "unity gaming services",
+    "ugs",
+    "authentication",
+    "sign-in",
+    "cloud save",
+    "save",
+    "leaderboards",
+    "leaderboard",
+    "player"
+  ],
+  "category": "Services",
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "A drop-in script that signs in, keeps a save slot in the cloud, sets a player name and submits and lists leaderboard scores.",
+      "path": "Samples~/BasicIntegration"
+    }
+  ]
+}
