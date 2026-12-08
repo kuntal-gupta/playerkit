@@ -26,7 +26,7 @@ Tested against Authentication 3.9.0, Cloud Save 3.4.2, Leaderboards 2.4.0 and Co
 **Package Manager → + → Add package from git URL…**
 
 ```
-https://github.com/kuntal-gupta/playerkit.git#v1.0.2
+https://github.com/kuntal-gupta/playerkit.git#v1.0.3
 ```
 
 Or add it to `Packages/manifest.json`:
@@ -34,12 +34,12 @@ Or add it to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.puzzlecraftgames.playerkit": "https://github.com/kuntal-gupta/playerkit.git#v1.0.2"
+    "com.puzzlecraftgames.playerkit": "https://github.com/kuntal-gupta/playerkit.git#v1.0.3"
   }
 }
 ```
 
-The `#v1.0.2` tag pins a version. Then open **Tools → Player Kit → Setup Window**, click **Create Settings** and install the packages it lists.
+The `#v1.0.3` tag pins a version. Then open **Tools → Player Kit → Setup Window**, click **Create Settings** and install the packages it lists.
 
 ## Scripting define
 

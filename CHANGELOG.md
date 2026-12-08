@@ -3,6 +3,11 @@
 All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] - 2026-12-08
+
+### Fixed
+- Loading a board for a player who has no score on it yet no longer logs a console warning. It still answers `NotFound`, as before.
+
 ## [1.0.2] - 2026-12-08
 
 ### Fixed

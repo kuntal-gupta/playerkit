@@ -254,10 +254,10 @@ namespace PlayerKit
             }
             catch (Exception e)
             {
-                var result = ServiceErrors.FromException<LeaderboardEntryData>(e, $"Loading the player's score on {board.Id}");
-                return result.Error == PlayerError.NotFound
-                    ? PlayerResult<LeaderboardEntryData>.Fail(PlayerError.NotFound, "The player has no score yet.")
-                    : result;
+                // A player with no score yet is an ordinary answer, not a failure worth a console warning.
+                if (ServiceErrors.Classify(e).error == PlayerError.NotFound)
+                    return PlayerResult<LeaderboardEntryData>.Fail(PlayerError.NotFound, "The player has no score yet.");
+                return ServiceErrors.FromException<LeaderboardEntryData>(e, $"Loading the player's score on {board.Id}");
             }
 #else
             return PlayerResult<LeaderboardEntryData>.Fail(PlayerError.NotAvailable, "The Leaderboards package is not installed.");

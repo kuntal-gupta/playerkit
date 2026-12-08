@@ -17,10 +17,10 @@ This guide takes you from an empty project to a signed-in player with a cloud sa
 **Package Manager → + → Add package from git URL…** and paste:
 
 ```
-https://github.com/kuntal-gupta/playerkit.git#v1.0.2
+https://github.com/kuntal-gupta/playerkit.git#v1.0.3
 ```
 
-Or add `"com.puzzlecraftgames.playerkit": "https://github.com/kuntal-gupta/playerkit.git#v1.0.2"` to the `dependencies` in `Packages/manifest.json`. The `#v1.0.2` tag pins a version.
+Or add `"com.puzzlecraftgames.playerkit": "https://github.com/kuntal-gupta/playerkit.git#v1.0.3"` to the `dependencies` in `Packages/manifest.json`. The `#v1.0.3` tag pins a version.
 
 ### Scripting define
 
