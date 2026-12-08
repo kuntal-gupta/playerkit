@@ -22,6 +22,10 @@ https://github.com/kuntal-gupta/playerkit.git#v1.0.0
 
 Or add `"com.puzzlecraftgames.playerkit": "https://github.com/kuntal-gupta/playerkit.git#v1.0.0"` to the `dependencies` in `Packages/manifest.json`. The `#v1.0.0` tag pins a version.
 
+### Scripting define
+
+The kit adds the `PLAYER_KIT` scripting define for Android, iOS and Standalone when it loads, and removes it just before the package is uninstalled (while its code can still run). Put every line of game code that names a Player Kit type, the `using PlayerKit;` too, inside `#if PLAYER_KIT`, with a fallback in `#else` where a value is returned. Removing the package then only turns the feature off. The kit's own code never uses the define.
+
 ## 2. Link the project to Unity Cloud
 
 Unity Gaming Services need to know which Unity Cloud project your game belongs to. Without the link every call fails with a missing project ID.

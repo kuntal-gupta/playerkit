@@ -41,6 +41,27 @@ Or add it to `Packages/manifest.json`:
 
 The `#v1.0.0` tag pins a version. Then open **Tools → Player Kit → Setup Window**, click **Create Settings** and install the packages it lists.
 
+## Scripting define
+
+When Player Kit is installed it adds the `PLAYER_KIT` scripting define for Android, iOS and Standalone, and it removes it just before the package is uninstalled. Wrap game code that names kit types in it, so the game still compiles without the kit:
+
+```csharp
+#if PLAYER_KIT
+using PlayerKit;
+#endif
+
+public bool IsOnline()
+{
+#if PLAYER_KIT
+    return PlayerAccount.IsSignedIn;
+#else
+    return false;
+#endif
+}
+```
+
+The kit's own code never uses the define.
+
 ## Quick start
 
 ```csharp
