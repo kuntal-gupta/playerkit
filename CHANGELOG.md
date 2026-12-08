@@ -3,7 +3,7 @@
 All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.1] - 2026-12-08
 
 ### Added
 - The `PLAYER_KIT` scripting define is added for Android, iOS and Standalone when the kit is installed, and removed just before it is uninstalled, so game code can wrap kit calls in `#if PLAYER_KIT`. The kit's own code doesn't use it.
