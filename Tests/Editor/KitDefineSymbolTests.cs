@@ -29,7 +29,15 @@ namespace PlayerKit.Tests
         public void Cleans_Trims_DropsEmptyAndDuplicates()
         {
             var result = KitDefineSymbol.WithSymbol(new[] { " A ", "", null, "A", " PLAYER_KIT", "B" }, "PLAYER_KIT", true);
-            CollectionAssert.AreEqual(new[] { "A", "B", "PLAYER_KIT" }, result);
+            CollectionAssert.AreEqual(new[] { "A", "PLAYER_KIT", "B" }, result);
+        }
+
+        // Moving the symbol to the end made Unity recompile forever beside another kit doing the same.
+        [Test]
+        public void On_KeepsTheSymbolWhereItAlreadyIs()
+        {
+            var list = new[] { "A", "PLAYER_KIT", "OTHER_KIT" };
+            CollectionAssert.AreEqual(list, KitDefineSymbol.WithSymbol(list, "PLAYER_KIT", true));
         }
 
         [Test]

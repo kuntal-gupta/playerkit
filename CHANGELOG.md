@@ -3,6 +3,11 @@
 All notable changes to this package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-08
+
+### Fixed
+- The `PLAYER_KIT` scripting define keeps its place in the list when it is already there. 1.0.1 moved it to the end on every load, so beside another kit that did the same (Notifications Kit 1.1.0) Unity recompiled without end.
+
 ## [1.0.1] - 2026-12-08
 
 ### Added
